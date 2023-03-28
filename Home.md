@@ -1,6 +1,7 @@
 # 강의
 ### express
 - [youtube - Vue 3 강의 - JWT를 이용하여 로그인 애플리케이션 만들기(Node.js, Express, JWT)](https://youtu.be/JR0jSscNNd4)
+- [youtube - Vue 3 강의 - REST API를 이용하여 메모 애플리케이션 만들기(Node.js, Express, MariaDB)](https://youtu.be/ADxbGlwhl_s)
 ### spring
 - [youtube - Vue 3 강의 - 스프링부트 REST API를 이용하여 쇼핑몰 만들기(JPA, MariaDB, JWT)](https://youtu.be/htYYSszfzv0)
 ### Ionic
