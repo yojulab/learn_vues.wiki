@@ -9,3 +9,4 @@
 - [youtube - Create an Ionic App with Vue + Vite - Part I](https://youtu.be/-FwQ6c6OreQ)
 - [youtube - Ionic in 30 Series: Ionic Vue](https://youtu.be/mJsxhUnP0Qc)
 - [git -  Vue Mobile Template 03](https://github.com/quetzalcroix/leasing-template)
+- [youtube - How To Create A Mobile App Using Vite, Vue and Ionic Capacitor In 8 Minutes Including Explanation](https://youtu.be/K_OwSHPxT-A)
